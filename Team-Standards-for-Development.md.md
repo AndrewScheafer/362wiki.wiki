@@ -1,5 +1,5 @@
 # Team Standards for Development
-**Owner:** ML Hardware Assessment | **Last Updated:** 2025-10-23
+**Owner:** ML Hardware Assessment | **Last Updated:** 2026-01-12
 
 ## Communication & Availability
 * **Synchronous:** Weekly team meetings with industry partner, **Tuesdays at 4pm PST** via Microsoft Teams.
@@ -20,3 +20,9 @@ We strive to be "AI Native." AI is an effective tool for digesting complex infor
 ## Work Quality & Deadlines
 * **Turn-In:** 24 hours prior to every assignment submission, each teammate must review the assignment and message in Teams that it is good for submission.
 * **Linting:** GitHub repos will have quality settings (linting filters) that block commits with errors.
+
+## Technical Standards (TBD)
+* **Testing Plan:** [TBD - e.g., "We will use PyTest for Python scripts and GoogleTest for C++ components."]
+* **Branching Strategy:** [TBD - e.g., "We will use Feature Branch Workflow. Direct pushes to Main are blocked."]
+* **Code Review:** All Pull Requests require 1 approval from a teammate before merging.
+* **CI/CD:** GitHub Actions will be used to enforce linting on every commit (as mentioned in Work Quality).
